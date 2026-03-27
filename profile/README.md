@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" alt="Retaia" width="120"/>
+  <img src="../images/logo.png" alt="Retaia" width="120"/>
 </p>
 
 <h1 align="center">Retaia</h1>
